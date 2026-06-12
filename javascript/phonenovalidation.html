@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function validate() {
+            var Contactno = document.myform.number.value;
+
+            if (isNaN(Contactno)){
+                alert('phone no cannot be charcters')
+                return false;
+            }
+            else if(Contactno.length !=10){
+                alert('invalid phone no')
+                return false;
+
+            }
+
+            else{
+                alert('validation sucessful')
+                    return true;
+
+                }
+            }
+              
+        
+    </script>
+</head>
+<body>
+
+<form name="myform" action="demo.jsp" method="post" onsubmit="return validate()">
+
+    Phoneno: <input type="number" name="number">
+
+    
+
+    <button type="submit">Check</button>
+
+</form>
+
+</body>
+</html>

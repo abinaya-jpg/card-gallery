@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grids</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <style>
+     body{
+        text-align: center;
+        display: flex;
+     }
+      .bg1{background:red; color:white;}
+        .bg2{background:blue; color:white;}
+        .bg3{background:green; color:white;}
+        .bg4{background:purple; color:white;}
+        .bg5{background:orange; color:white;}
+        .col{
+            padding:20px;
+            text-align:center;
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+       <div class="container mt-4">
+    
+    <div class="row">
+        <div class="col bg1">MY website</div>
+        <div class="col bg2">This is second column</div>
+        <div class="col bg3">This is third column</div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col bg4">This is the fourth column</div>
+        <div class="col bg5">This is the fifth column</div>
+    </div>
+
+    <div class="text-center mt-4">
+        <button class="btn btn-primary" onclick="showAlert()">Click me</button>
+    </div>
+
+</div>
+            
+        <script>
+            function showAlert(){
+                alert('Welcome');
+            }
+        </script>
+
+       
+    </div>
+</body>
+</html>

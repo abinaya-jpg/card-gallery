@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function checkpassword(){
+            var password = document.myform.pass1.value;
+            var retypepassword = document.myform.pass2.value;
+            
+
+            if(!/[A-Z]/.test(password)){
+                alert('uppercase letter is missing')
+                return false;
+
+            }
+            else if(!/[$^*&]/.test(password)){
+                alert('special charcters are missing in password.')
+                return false;
+            }
+
+            else if(password != retypepassword){
+                alert('password mismatched')
+                return false;
+            }
+
+
+            else{
+                alert('password is correct.')
+                return true;
+            }
+
+        }
+    </script>
+</head>
+<body>
+    <form name="myform" action="demo.jsp" method="post" onsubmit="return checkpassword()">
+        Password:
+        <input type="password" name="paas1">
+        Retype Password:
+        <input type="password" name="pass2">
+        
+        <button type="submit">submit</button>
+
+    </form>
+</body>
+   
+</html>

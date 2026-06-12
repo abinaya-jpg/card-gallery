@@ -1,0 +1,17 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: violet;
+    height: 20vh;
+}
+ul{
+    display:flex;
+    gap:20px
+}
+li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}

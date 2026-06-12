@@ -1,0 +1,15 @@
+.container{
+    background-color: bisque;
+    font-size:2em;
+    display: flex;
+    justify-content: space-between;
+    height: 100vh;
+}
+.item{
+    color: beige;
+    background-color: blueviolet;
+}
+.item5{
+    align-self:flex-start;
+    /*default position vertical*/
+}

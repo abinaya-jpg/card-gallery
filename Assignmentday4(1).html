@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment1</title>
+    <style>
+        body{
+            display: grid;
+            grid-template-areas:
+            "header header header"
+            "nav article article"
+            "nav ads ads"
+            "footer footer footer";
+            grid-template-rows:60px 1fr 20% 60px  ;
+            grid-template-columns: 20% 1fr 20%;
+            margin: 0;
+            grid-gap:5px;
+            height: 100vh;
+        }
+        #pageheader{
+        grid-area: header;
+     }
+     #pagefooter{
+        grid-area: footer;
+     }
+     #mainarticle{
+        grid-area: article;
+     }
+     #mainNav{
+        grid-area:nav;
+     }
+     #ads{
+       grid-area: ads;
+     }
+     article,header,footer,div,nav{
+        background-color:black;
+        padding: 20px;
+        color: white;
+     }
+    
+        
+
+        
+    </style>
+</head>
+<body>
+    <header id="pageheader">Header</header>
+    
+    <article id="mainarticle">Article</article>
+    <nav id="mainNav">Navbar</nav>
+    <div id="ads">Advertisment</div>
+    <footer id="pagefooter">Footer</footer>
+
+
+</body>
+</html>

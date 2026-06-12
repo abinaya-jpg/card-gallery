@@ -1,0 +1,6 @@
+ html-- hypertext markup language 
+ it is a open source 
+ <!doctype html> tells the version to the browser 
+ browser works with the help of search engine 
+ html uses elements  nad attributes 
+ ELEMENTS: where the  

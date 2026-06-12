@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+ let attempt=0;
+let maxattemp=3;
+let password='1234';
+let enteredpassword='';
+while(enteredpassword !=password && attempt<maxattemp)
+{
+enteredpassword=prompt('enter password');
+attempt++;
+}
+if(enteredpassword==password){
+  confirm('successfully  login');
+  
+}
+
+else{
+  confirm('login unsucessful');
+  
+}
+</script>
+</head>
+<body>
+
+</body>
+</html>

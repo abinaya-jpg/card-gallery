@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice</title>
+    <style>
+        body{
+            display: grid;
+            grid-template-areas: 
+            "header header header"
+            "nav article ads"
+            "footer footer footer";
+            grid-template-rows: 50px 1fr 50px;
+            grid-template-columns: 10% 1fr 10%;
+            height: 50vh;
+            margin: 0;
+            grid-gap:2px;
+            padding: 10px;
+        }
+        #pageheader{
+            grid-area: header;
+        }
+        #pagefooter{
+            grid-area: footer;
+        }
+        #nav{
+            grid-area: nav;
+        }
+        #ads{
+            grid-area: ads;
+        }
+        #mainArticle{
+            grid-area: article;
+        }
+        article,footer,nav,div,header{
+            background-color:red;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <header id="pageheader">Header</header>
+    <article id="mainArticle">Article</article>
+    <nav id="nav">Navigation</nav>
+    <div id="ads">Advertisment</div>
+    <footer id="pagefooter">Footer</footer>
+    
+</body>
+</html>

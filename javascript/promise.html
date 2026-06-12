@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+//         function login(mobileNumber, otp){
+
+//     return new Promise((resolve, reject) => {
+
+//         console.log("Sending OTP to", mobileNumber);
+
+//         let correctOTP = 1234;
+
+//         if(otp === correctOTP){
+
+//             resolve("Login Successful");
+//         }
+//         else{
+
+//             reject("Login Unsuccessful");
+//         }
+//     });
+// }
+
+// login("9876543210", 1234)
+
+// .then((result) => {
+
+//     console.log(result);
+// })
+
+// .catch((error) => {
+
+//     console.log(error);
+// });
+
+function Order(){
+
+    return new Promise((resolve) => {
+
+        resolve("Payment Success");
+    });
+}
+
+function packed(){
+
+    return new Promise((resolve) => {
+
+        resolve("Product Packed");
+    });
+}
+
+function shipped(){
+
+    return new Promise((resolve) => {
+
+        resolve("Product Shipped");
+    });
+}
+
+function delivered(){
+
+    return new Promise((resolve) => {
+
+        resolve("Product Delivered");
+    });
+}
+
+Order()
+
+.then((result) => {
+
+    console.log(result);
+
+    return packed();
+})
+
+.then((result) => {
+
+    console.log(result);
+
+    return shipped();
+})
+
+.then((result) => {
+
+    console.log(result);
+
+    return delivered();
+})
+
+.then((result) => {
+
+    console.log(result);
+})
+
+.catch((error) => {
+
+    console.log(error);
+});
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

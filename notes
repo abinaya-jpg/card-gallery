@@ -1,0 +1,25 @@
+A transition means it is an property in css which is used to change the effect or an event during an user hovers
+css prpperty for transition and transform 
+transition property --> typically occurs when a user hover
+transition-duration --> how many milesec a transition effect takes to complete
+transition-timing-function --> specify the speed curve 
+transition-delay --> transition effect to start
+transition-timing-function
+ease: starts with slow and accelarate at end.(ease is most commonly used and also consider as best)
+ease-out:strats with full speed and accelarate till the end.
+ease-in-out: starts slowly inbetween spped and end slow.
+ease-in:starts slowly accelarate till end
+
+
+
+The the transform oroperty which is uesd to chnage teh apperance of the whole object/of an element
+the properties are :
+transform:
+-->translate
+-->translatex()- for horizontal
+-->translatey()-for vertical
+-->transform:scale()
+-->scalex()
+-->scaley()
+-->rotate(degree)
+-->transform:skew(degree,degree)(horizontal,vertical)

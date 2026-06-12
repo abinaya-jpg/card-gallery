@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+       body{
+        margin: 100px auto;
+        width: 50%;
+       
+
+       }
+       h1{
+        text-align: center;
+       }
+       .navdiv {
+       padding: 10px;
+       text-align: center;
+       }
+       fieldset{
+        height: 300px;
+        padding: 100px;
+        background-color: whitesmoke;
+        border: 20px solid orange;
+       }
+       .submit{
+        text-align: center;
+        padding: 10px;
+       }
+       .submit button{
+        text-align: center;
+        padding: 10px;
+        background-color: orange;
+        border-radius: 10%;
+        width: 100px;
+       
+    }
+    .navdiv input{
+    padding: 10px;
+    border: 2px solid gray;
+    outline: none;
+}
+
+.navdiv input:focus{
+    border-color: orange;
+}
+   
+
+.navdiv input:focus{
+    border-color: orange;
+}
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form action="/login" method="post">
+        <fieldset>
+
+            <div class="navdiv">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="Username" placeholder="Username">
+            </div>
+
+            <div class="navdiv">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Password">
+            </div>
+
+            <div class="navdiv">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email">
+            </div>
+            <div class="navdiv">
+               <i class="fa-solid fa-phone"></i>
+                <input type="Contact number" id="Contact number" placeholder="Contact number">
+            </div>
+            <div class="navdiv">
+               <i class="fa-solid fa-calendar"></i>
+            <input type="Date" id="Date" placeholder="Date">
+            </div>
+            <div class="submit"><button>Submit</button></div>
+
+
+
+        </fieldset>
+    </form>
+
+</body>
+</html>

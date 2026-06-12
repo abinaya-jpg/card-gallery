@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="test">selects</p>
+    <p class="test">All matching</p>
+    <h1 class="test">elements</h1>
+    <script>
+        let x = document.querySelectorAll(".test");
+        console.log(x);
+
+        x[0].style.color='red';
+        x[1].style.color ='green';
+        x[2].style.color='blue';
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+    <style>
+        body{
+            display: grid;
+            grid-template-areas: 
+            "header"
+            "navbar"
+            "ads";
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-gap: 10px;
+            height: 100vh;
+           
+        }
+        #pageheader{
+            grid-area: header;
+        }
+        #navbar{
+            grid-area: navbar;
+        }
+        #ads{
+            grid-area: ads;
+        }
+        header,nav,div{
+            background-color: blueviolet;
+            color: black;
+
+        }
+
+    </style>
+</head>
+<body>
+   <header id="pageheader">header</header> 
+   <nav id="navbar">navbar</nav>
+   <div id="ads">Advertisment</div>
+</body>
+</html>

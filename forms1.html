@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Registration Form in HTML/CSS</h1>
+    <p>The form is used to collect data from user/client the same is post to the server</p>
+    <form action="/login" method="post">
+        <fieldset>
+        <legend>
+            <label for="fname">username:</label>
+            <input type="text" id="fname" placeholder="Firstname">
+
+             <label for="lname">Lastname:</label>
+            <input type="text" id="lname" placeholder="Lastname">
+
+             
+
+             <label for="email">Email:</label>
+            <input type="email" id="email" required><br>
+
+             <label for="password">password:</label>
+            <input type="password" id="password" required>
+
+             <label for="repeat">Repeat password:</label>
+            <input type="password" id="password" placeholder="repeat password">
+
+            <label for="date">Date:</label>
+            <input type="date" id="date" placeholder="DD/MM/YYYY">
+
+             <label for="Contact">Contac no:</label>
+            <input type="number" id="Contact">
+
+            <input type="radio" name="gender" value="male" id="male" required>
+             <label for="male">Male</label>
+             
+             <input type="radio" name="gender" value="female" id="female" required>
+             <label for="female">Female</label>
+
+             <input type="radio" name="gender" value="others" id="others" required>
+             <label for="others">Others</label>
+
+             <label for="file">File:</label>
+            <input type="file" id="file">
+            <button name="button">Submmit</button>
+
+
+        </legend>
+    </fieldset>
+    </form>
+</body>
+</html>

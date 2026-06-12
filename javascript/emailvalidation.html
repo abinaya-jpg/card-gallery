@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function checkemail() {
+            var email = document.myform.email.value;
+            var pattern = '/^[^]+@[^]+\.[a-z]{2,3}/';
+            if(pattern != email){
+                alert('enter a valid email');
+                return false;
+                
+            }
+            else{
+                alert('email validation sucessful');
+                return true;
+                
+                
+            }
+
+
+            
+        }
+    </script>
+
+</head>
+<body>
+    <form name="myform" action="demo.jsp" method="post" onsubmit="return checkemail()">
+    Email:
+    <input type="email" name ="email">
+
+    <button type ="submit" value="check email">submit</button>
+    </form>
+</body>
+</html>
+<!-- action:(path address)
+url page
+data not secured
+pagination/filters/non sensitive data/
+
+method:post 
+http 
+datasecured
+
+nothing exists -- null
+something exists --  -->

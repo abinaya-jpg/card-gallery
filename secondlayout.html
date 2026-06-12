@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smantic tag2</title>
+    <style>
+        body{
+            display: grid;
+            grid-template-areas:
+            "nav header header"
+            "nav article ads"
+            "nav footer footer";
+            grid-template-rows:60px 1fr 60px ;
+            grid-template-columns: 20% 1fr 20%;
+            margin: 0;
+            grid-gap:5px;
+            height: 100vh;
+        }
+        #pageheader{
+        grid-area: header;
+     }
+     #pagefooter{
+        grid-area: footer;
+     }
+     #mainarticle{
+        grid-area: article;
+     }
+     #mainNav{
+        grid-area:nav;
+     }
+     #ads{
+       grid-area: ads;
+     }
+     article,header,footer,div,nav{
+        background-color:gray;
+        padding: 20px;
+     }
+    
+        
+
+        
+    </style>
+</head>
+<body>
+    <header id="pageheader">Header</header>
+    
+    <article id="mainarticle">Article</article>
+    <nav id="mainNav">Navbar</nav>
+    <div id="ads">Advertisment</div>
+    <footer id="pagefooter">Footer</footer>
+
+
+</body>
+</html>
+<!--create nav header header
+nav article ads
+nav footer footer-->
